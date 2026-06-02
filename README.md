@@ -1,6 +1,31 @@
 # Decodelabs-Task2-Exploratory-Data-Analysis-EDA
 Exploratory Data Analysis (EDA) project on a cleaned E-Commerce Sales dataset, including descriptive statistics, pivot table analysis, conditional formatting, outlier detection, key business insights, and actionable recommendations.
+___
+<img width="1920" height="1080" alt="Tasks 2(1)" src="https://github.com/user-attachments/assets/2540f112-0a1e-4d83-a440-3725328a6f58" />
+<img width="1920" height="1080" alt="Tasks 2 (2)" src="https://github.com/user-attachments/assets/e733e868-a43f-4878-aabc-321b621904e7" />
+<img width="1920" height="1080" alt="Tasks 2(3)" src="https://github.com/user-attachments/assets/cb802a41-a4cd-48d5-bc46-e4375be2a4c1" />
 
+## Table of Contents:
+* Project Overview
+* Objectives
+* Tools Used
+* Data Description
+* Key Findings & Observations
+* Order and Sales Performance
+* Product Performance
+* Outlier Analysis
+* Order Status Analysis
+* Payment Method Analysis
+* Referral Source Analysis
+* Category Distribution
+* Business Insights
+* Recommendations
+* Sales & Marketing
+*  Operations
+*  Customer Experience
+*  Business Strategy
+*  Conclusion
+  
 ## Project Overview
 
 This repository contains the second phase of the Decode Labs Data Analytics Project. After completing the data cleaning process in Task 1, the cleaned dataset was analyzed using Exploratory Data Analysis (EDA) techniques to uncover patterns, trends, anomalies, and business insights.
@@ -13,8 +38,7 @@ The objective of this task is to understand the structure of the dataset, summar
 
 The following EDA activities were performed:
 
-* Conducted basic descriptive statistics (mean, median, count, minimum, maximum, range).
-* Performed advanced descriptive statistics to understand data distribution.
+* Conducted basic descriptive statistics (Mean, Median, Count, Minimum, Maximum, Sum) to understand data distribution.
 * Summarized data using Pivot Tables.
 * Applied Conditional Formatting to highlight trends, patterns, and exceptions.
 * Identified outliers using statistical methods.
@@ -35,7 +59,7 @@ The following EDA activities were performed:
 
 ## Dataset Description
 
-The dataset contains e-commerce transaction records with fields such as:
+The dataset contains E-Commerce Sales transaction records with fields such as:
 
 * Order ID
 * Date
