@@ -1,5 +1,5 @@
 # Decodelabs-Task2-Exploratory-Data-Analysis-EDA
-Exploratory Data Analysis (EDA) project on a cleaned E-Commerce Sales dataset, including descriptive statistics, pivot table analysis, conditional formatting, outlier detection, key business insights, and actionable recommendations.
+Exploratory Data Analysis (EDA) project on E-Commerce Sales dataset, including descriptive statistics, pivot table analysis, conditional formatting, outlier detection, key business insights, and actionable recommendations.
 ___
 <img width="1920" height="1080" alt="Tasks 2(1)" src="https://github.com/user-attachments/assets/2540f112-0a1e-4d83-a440-3725328a6f58" />
 <img width="1920" height="1080" alt="Tasks 2 (2)" src="https://github.com/user-attachments/assets/e733e868-a43f-4878-aabc-321b621904e7" />
@@ -25,6 +25,7 @@ ___
 *  Customer Experience
 *  Business Strategy
 *  Conclusion
+*  Author
   
 ## Project Overview
 
@@ -160,3 +161,13 @@ The dataset contains E-Commerce Sales transaction records with fields such as:
 ## Conclusion
 
 The Exploratory Data Analysis provided valuable insights into customer purchasing patterns, product demand, revenue performance, payment preferences, and marketing effectiveness. The findings highlight opportunities for improving operational efficiency, strengthening marketing strategies, and maximizing revenue growth through data-driven decision-making.
+
+## Author
+
+**[Clement Eghosa] |Data Analyst |Power BI |SQL | EXCEL**
+ 
+ DecodeLabs[Intern]
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/eghosa-osalob)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Profile-black?logo=github)](https://github.com/Eghosa-Dataguy)
+
